@@ -33,7 +33,7 @@ Tech Stack
 
 Live Demo
 
-"StudyFlow" (student-task-manager-cyan-ten.vercel.app)
+"StudyFlow" (https://student-task-manager-cyan-ten.vercel.app/)
 
 API Endpoints
 
